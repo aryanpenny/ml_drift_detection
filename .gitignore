@@ -22,3 +22,9 @@ models/
 
 # Misc
 $/
+
+# Generated runtime state
+mlflow.db
+data/monitoring_state.json
+.DS_Store
+.pytest_cache/
